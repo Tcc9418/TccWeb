@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>汤淳 — 个人介绍</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Noto+Serif+SC:wght@300;400;500;600;700;900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Atmospheric gradient orbs -->
+  <div class="bg-atmosphere">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Noise texture overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Dot grid pattern -->
+  <div class="bg-dots"></div>
+
+  <!-- Page loader -->
+  <div class="page-loader" id="page-loader">
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- Floating nav indicators -->
+  <nav class="side-nav" aria-label="页面导航">
+    <a href="#hero" class="nav-dot active" data-section="hero" aria-label="首页"></a>
+    <a href="#about" class="nav-dot" data-section="about" aria-label="关于我"></a>
+    <a href="#skills" class="nav-dot" data-section="skills" aria-label="技术能力"></a>
+    <a href="#projects" class="nav-dot" data-section="projects" aria-label="项目经历"></a>
+    <a href="#contact" class="nav-dot" data-section="contact" aria-label="联系方式"></a>
+  </nav>
+
+  <!-- Main container -->
+  <main class="container">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-text" aria-hidden="true">FULL-STACK</div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow reveal">
+          <span class="eyebrow-line"></span>
+          <span class="eyebrow-text">FULL-STACK DEVELOPER</span>
+          <span class="eyebrow-line"></span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="title-greeting reveal delay-1">你好，我是</span>
+          <span class="title-name-wrapper reveal delay-2">
+            <span class="title-name">汤淳</span>
+            <span class="title-name-shadow" aria-hidden="true">汤淳</span>
+          </span>
+        </h1>
+
+        <p class="hero-tagline reveal delay-3">
+          数据科学与大数据技术专业<span class="text-accent">全栈开发者</span>，<br>热衷于将创意转化为<span class="text-gold">落地的产品</span>
+        </p>
+
+        <div class="hero-actions reveal delay-4">
+          <a href="#projects" class="btn btn-filled">
+            <span>查看项目</span>
+            <svg width="15" height="15" viewBox="0 0 15 15" fill="none" class="btn-arrow">
+              <path d="M1 7.5H14M14 7.5L9 2.5M14 7.5L9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <span>联系我</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-3" aria-hidden="true">
+        <div class="hero-geometry">
+          <div class="geo-rect geo-main"></div>
+          <div class="geo-rect geo-accent"></div>
+          <div class="geo-circle geo-gold"></div>
+          <div class="geo-line geo-h"></div>
+          <div class="geo-line geo-v"></div>
+          <div class="geo-dot-pattern"></div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span class="scroll-text">SCROLL</span>
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+      <div class="section-label reveal">/ 关于</div>
+
+      <div class="section-header reveal">
+        <h2 class="section-title">
+          <span class="title-num">02</span>
+          关于我
+        </h2>
+        <p class="section-subtitle">
+          桂林学院 · 数据科学与大数据技术专业<br>
+          <span class="text-accent">2022.09 – 2026.06</span>
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-narrative reveal delay-1">
+          <p>具备<span class="text-gold">充足的知识体系</span>做基础，项目经验丰富，善于分析和吸取经验。拥有优秀的理解能力和沟通能力，思维开放，能迅速接受新知识，有较强的抗压力和执行力。</p>
+          <p>曾担任学校记者团工作，负责部员培训并组织交流会议，多次参与活动策划实施，有运营<span class="text-gold">抖音、公众号</span>的经验。担任过桂林学院教务与产教融合处志愿者助理。</p>
+          <p>2025年暑期在<span class="text-accent">江苏省澄信检验检测认证股份有限公司</span>实习，任全栈工程师岗位，独立完成用户权限与数据看板模块。</p>
+        </div>
+
+        <div class="about-metrics reveal delay-2">
+          <div class="metric-item">
+            <span class="metric-num" data-count="4">4</span>
+            <span class="metric-suffix">年</span>
+            <span class="metric-label">专业学习经历</span>
+            <div class="metric-bg" aria-hidden="true">EDU</div>
+          </div>
+          <div class="metric-item">
+            <span class="metric-num" data-count="5">5</span>
+            <span class="metric-suffix">+</span>
+            <span class="metric-label">完成项目</span>
+            <div class="metric-bg" aria-hidden="true">PRJ</div>
+          </div>
+          <div class="metric-item">
+            <span class="metric-num" data-count="2">2</span>
+            <span class="metric-suffix">端</span>
+            <span class="metric-label">前后端全栈</span>
+            <div class="metric-bg" aria-hidden="true">FS</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="skills" id="skills">
+      <div class="section-label reveal">/ 技能</div>
+
+      <div class="section-header reveal">
+        <h2 class="section-title">
+          <span class="title-num">03</span>
+          技术能力
+        </h2>
+      </div>
+
+      <!-- Skill clusters: frontend + backend only -->
+      <div class="skill-clusters">
+        <div class="skill-cluster reveal delay-1">
+          <div class="cluster-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+            </svg>
+          </div>
+          <h3 class="cluster-name">前端开发</h3>
+          <div class="cluster-tags">
+            <span class="pill">Vue.js 3</span><span class="pill">React</span><span class="pill">微信小程序</span>
+            <span class="pill">HTML5 / CSS3</span><span class="pill">JavaScript</span><span class="pill">Element Plus</span>
+            <span class="pill">ECharts</span>
+          </div>
+        </div>
+
+        <div class="skill-cluster reveal delay-2">
+          <div class="cluster-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <ellipse cx="12" cy="4" rx="8" ry="3"/><path d="M4 4v5c0 1.66 3.58 3 8 3s8-1.34 8-3V4"/><path d="M4 9v5c0 1.66 3.58 3 8 3s8-1.34 8-3V9"/><path d="M4 14v5c0 1.66 3.58 3 8 3s8-1.34 8-3v-5"/>
+            </svg>
+          </div>
+          <h3 class="cluster-name">后端开发</h3>
+          <div class="cluster-tags">
+            <span class="pill">Spring Boot</span><span class="pill">Java</span><span class="pill">Python</span>
+            <span class="pill">MySQL</span><span class="pill">MyBatis</span><span class="pill">RESTful API</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proficiency -->
+      <div class="proficiency reveal">
+        <h4 class="proficiency-heading">PROFICIENCY</h4>
+        <div class="proficiency-list">
+          <div class="prof-item">
+            <div class="prof-info">
+              <span>Vue.js / 微信小程序 / HTML5 & CSS3</span>
+              <span class="prof-pct">90%</span>
+            </div>
+            <div class="prof-track"><div class="prof-fill" style="--w:90%"></div></div>
+          </div>
+          <div class="prof-item">
+            <div class="prof-info">
+              <span>Spring Boot / Java / MySQL</span>
+              <span class="prof-pct">85%</span>
+            </div>
+            <div class="prof-track"><div class="prof-fill" style="--w:85%"></div></div>
+          </div>
+          <div class="prof-item">
+            <div class="prof-info">
+              <span>Python / ECharts 数据可视化</span>
+              <span class="prof-pct">80%</span>
+            </div>
+            <div class="prof-track"><div class="prof-fill" style="--w:80%"></div></div>
+          </div>
+          <div class="prof-item">
+            <div class="prof-info">
+              <span>React / Element Plus / RESTful API</span>
+              <span class="prof-pct">75%</span>
+            </div>
+            <div class="prof-track"><div class="prof-fill" style="--w:75%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" id="projects">
+      <div class="section-label reveal">/ 项目</div>
+
+      <div class="section-header reveal">
+        <h2 class="section-title">
+          <span class="title-num">04</span>
+          项目经历
+        </h2>
+      </div>
+
+      <div class="project-list">
+
+        <!-- Featured: 智慧算室预约系统 -->
+        <article class="proj-card proj-featured reveal delay-1">
+          <span class="proj-num proj-num-accent">★</span>
+          <div class="proj-body">
+            <div class="proj-accent-bar proj-accent-bar-gold"></div>
+            <div class="proj-content">
+              <h3 class="proj-title">智慧算室预约系统</h3>
+              <p class="proj-desc">
+                独立完成<span class="text-gold">从0到1</span>的全栈项目。系统采用前后端分离架构，<strong>后端基于 Spring Boot</strong>，前端包含<strong>微信小程序端</strong>（面向用户和教师）与<strong>商户管理端</strong>（Vue.js 3 架构），实现多端协同设计。
+              </p>
+              <p class="proj-desc proj-desc-detail">
+                涵盖<strong>舞室预约</strong>、课程购买、<strong>签到签退</strong>、教师管理、数据统计等功能模块。有效提升舞室运营效率，优化用户体验，推动舞室行业向智能化、平台化方向发展。
+              </p>
+              <div class="proj-pills">
+                <span class="pill pill-sm pill-accent">Spring Boot</span>
+                <span class="pill pill-sm pill-accent">Vue.js 3</span>
+                <span class="pill pill-sm pill-accent">微信小程序</span>
+                <span class="pill pill-sm">MySQL</span>
+                <span class="pill pill-sm">MyBatis</span>
+                <span class="pill pill-sm">前后端分离</span>
+              </div>
+            </div>
+          </div>
+          <span class="proj-arrow" aria-hidden="true">↗</span>
+        </article>
+
+        <article class="proj-card reveal delay-2">
+          <span class="proj-num">02</span>
+          <div class="proj-body">
+            <div class="proj-accent-bar"></div>
+            <div class="proj-content">
+              <h3 class="proj-title">学生成绩管理系统</h3>
+              <p class="proj-desc">基于前后端分离架构，涵盖学生信息录入、成绩增删改查、学期绩点自动计算及成绩单导出，支持按班级、科目维度进行<strong>成绩统计分析</strong>。</p>
+              <div class="proj-pills">
+                <span class="pill pill-sm">Vue.js</span><span class="pill pill-sm">Spring Boot</span>
+                <span class="pill pill-sm">MySQL</span><span class="pill pill-sm">RESTful API</span>
+              </div>
+            </div>
+          </div>
+          <span class="proj-arrow" aria-hidden="true">↗</span>
+        </article>
+
+        <article class="proj-card reveal delay-3">
+          <span class="proj-num">03</span>
+          <div class="proj-body">
+            <div class="proj-accent-bar"></div>
+            <div class="proj-content">
+              <h3 class="proj-title">数据可视化 ECharts 项目</h3>
+              <p class="proj-desc">利用 ECharts 库将业务数据转化为折线图、柱状图、饼图及地理坐标热力图，通过<strong>动态数据加载</strong>与图表联动交互，直观展示销售趋势与用户分布。</p>
+              <div class="proj-pills">
+                <span class="pill pill-sm">ECharts</span><span class="pill pill-sm">JavaScript</span>
+                <span class="pill pill-sm">Python</span><span class="pill pill-sm">数据可视化</span>
+              </div>
+            </div>
+          </div>
+          <span class="proj-arrow" aria-hidden="true">↗</span>
+        </article>
+
+        <article class="proj-card reveal delay-4">
+          <span class="proj-num">04</span>
+          <div class="proj-body">
+            <div class="proj-accent-bar"></div>
+            <div class="proj-content">
+              <h3 class="proj-title">影评大数据分析可视化</h3>
+              <p class="proj-desc">爬取电影评分平台海量用户评论数据，结合<strong>情感分析</strong>与<strong>词频统计</strong>，在可视化面板呈现口碑情感倾向占比、高频关键词及评分对比图。</p>
+              <div class="proj-pills">
+                <span class="pill pill-sm">Python</span><span class="pill pill-sm">ECharts</span>
+                <span class="pill pill-sm">情感分析</span><span class="pill pill-sm">数据爬取</span>
+              </div>
+            </div>
+          </div>
+          <span class="proj-arrow" aria-hidden="true">↗</span>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <div class="section-label reveal">/ 联系</div>
+
+      <div class="section-header reveal">
+        <h2 class="section-title">
+          <span class="title-num">05</span>
+          联系方式
+        </h2>
+        <p class="section-subtitle">
+          如果你对我的项目感兴趣，或是有合作的机会，<br>欢迎随时联系。
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-links reveal delay-1">
+          <a href="mailto:ouyangnana9418@163.com" class="contact-link-card">
+            <span class="clc-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13L2 4"/>
+              </svg>
+            </span>
+            <span class="clc-text">
+              <span class="clc-label">EMAIL</span>
+              <span class="clc-value">ouyangnana9418@163.com</span>
+            </span>
+            <span class="clc-arrow">↗</span>
+          </a>
+          <a href="tel:18061528217" class="contact-link-card">
+            <span class="clc-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/>
+              </svg>
+            </span>
+            <span class="clc-text">
+              <span class="clc-label">PHONE</span>
+              <span class="clc-value">18061528217</span>
+            </span>
+            <span class="clc-arrow">↗</span>
+          </a>
+          <a href="https://github.com" class="contact-link-card" target="_blank" rel="noopener">
+            <span class="clc-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+              </svg>
+            </span>
+            <span class="clc-text">
+              <span class="clc-label">GITHUB</span>
+              <span class="clc-value">github.com/your-handle</span>
+            </span>
+            <span class="clc-arrow">↗</span>
+          </a>
+        </div>
+
+        <form class="contact-form reveal delay-2" id="contact-form">
+          <div class="field">
+            <input type="text" id="name" name="name" required placeholder="你的名字">
+            <label for="name" class="field-label">NAME</label>
+          </div>
+          <div class="field">
+            <input type="email" id="email" name="email" required placeholder="your@email.com">
+            <label for="email" class="field-label">EMAIL</label>
+          </div>
+          <div class="field">
+            <textarea id="message" name="message" rows="4" required placeholder="说点什么..."></textarea>
+            <label for="message" class="field-label">MESSAGE</label>
+          </div>
+          <button type="submit" class="btn btn-filled btn-block">
+            <span>发送消息</span>
+            <svg width="15" height="15" viewBox="0 0 15 15" fill="none" class="btn-arrow">
+              <path d="M1 7.5H14M14 7.5L9 2.5M14 7.5L9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <span class="footer-text">© 2026 汤淳</span>
+        <span class="footer-sep">·</span>
+        <span class="footer-text">Crafted with intent</span>
+        <span class="footer-accent"></span>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress">
+    <div class="scroll-progress-bar" id="scroll-bar"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
